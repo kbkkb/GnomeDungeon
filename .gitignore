@@ -1,14 +1,18 @@
-# 测试产物：每次跑测试都会重新生成，不进版本库
-test/*.png
-
-# 依赖（本项目零依赖，但浏览器冒烟测试可能用到 playwright-core）
+# Local dependencies, caches and build output
 node_modules/
-package-lock.json
+__pycache__/
+*.pyc
+.cache/
+*.log
+/release/
+/nul
 
-# 系统/编辑器垃圾
+# Local verification captures; keep the SVG atlas and CSV manifest.
+/previews/*.jpg
+/test/*.png
+
 .DS_Store
 Thumbs.db
 desktop.ini
 .idea/
 .vscode/
-*.log
