@@ -7,7 +7,7 @@ OUTPUT = ROOT / "release"
 WEB = [
     "index.html", "game.html", "preview.js", "preview.css",
     "app.js", "art.js", "asset-catalog.js", "battle.js", "content.js", "model.js",
-    "style.css", "v2.css", "expansion.css", "resources.css", "loadouts.css",
+    "verdant-base.css", "v2.css", "expansion.css", "resources.css", "loadouts.css",
     "shop.css", "polish.css",
 ]
 SOURCE = WEB + [
